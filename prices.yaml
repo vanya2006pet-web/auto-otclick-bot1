@@ -1,0 +1,93 @@
+project_types:
+  small_fix:
+    label: "Небольшая доработка"
+    direct_market: 10000
+    platform_floor: 2000
+    platform_factor: 0.60
+    default_days: 1
+  page_layout:
+    label: "Вёрстка страницы"
+    direct_market: 22000
+    platform_floor: 6000
+    platform_factor: 0.58
+    default_days: 2
+  landing:
+    label: "Лендинг"
+    direct_market: 55000
+    platform_floor: 10000
+    platform_factor: 0.58
+    default_days: 4
+  business_site:
+    label: "Сайт компании"
+    direct_market: 70000
+    platform_floor: 15000
+    platform_factor: 0.58
+    default_days: 6
+  corporate_site:
+    label: "Корпоративный сайт"
+    direct_market: 140000
+    platform_floor: 30000
+    platform_factor: 0.60
+    default_days: 12
+  ecommerce:
+    label: "Интернет-магазин"
+    direct_market: 230000
+    platform_floor: 50000
+    platform_factor: 0.62
+    default_days: 18
+  telegram_bot:
+    label: "Telegram-бот"
+    direct_market: 80000
+    platform_floor: 12000
+    platform_factor: 0.58
+    default_days: 5
+  web_app:
+    label: "Веб-приложение"
+    direct_market: 280000
+    platform_floor: 50000
+    platform_factor: 0.62
+    default_days: 20
+  mobile_app:
+    label: "Мобильное приложение"
+    direct_market: 450000
+    platform_floor: 80000
+    platform_factor: 0.62
+    default_days: 30
+  automation:
+    label: "Автоматизация / интеграция"
+    direct_market: 90000
+    platform_floor: 12000
+    platform_factor: 0.58
+    default_days: 6
+  design:
+    label: "Дизайн интерфейса"
+    direct_market: 50000
+    platform_floor: 10000
+    platform_factor: 0.60
+    default_days: 4
+
+complexity_factors:
+  low: 0.80
+  medium: 1.00
+  high: 1.45
+
+platform_budget_cap: 0.85
+round_to: 500
+
+direct_lead_prices:
+  default: 55000
+  стоматология: 75000
+  клиника: 75000
+  медицина: 75000
+  юрист: 65000
+  адвокат: 65000
+  автосервис: 60000
+  строительство: 80000
+  ремонт: 65000
+  ресторан: 60000
+  кафе: 50000
+  салон красоты: 50000
+  образование: 60000
+  производство: 90000
+  мебель: 75000
+  доставка: 70000
